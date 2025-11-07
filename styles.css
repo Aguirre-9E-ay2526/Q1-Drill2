@@ -1,0 +1,18 @@
+body {
+
+}
+
+.hero-image{
+    background-image: url(Heavens_Gate_and_The_Pink_Panther.jpg);
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.hero-text {
+    font-family: "Exo 2", sans-serif;
+    color: rgba(115, 0, 255, 0.578);
+     
+}
